@@ -34,3 +34,5 @@ Author
 Shadab Khan
 Demo Video
 (https://drive.google.com/file/d/1eWTjG7Kgfnx0d1LoopMhq5HUyjkF3tlS/view?usp=drivesdk )
+This is my Java project demonstration video. In this video, I have explained the project introduction, working process, features, and output. This project was developed using Java programming as part of my practical learning.
+(https://drive.google.com/file/d/1gNEzOyToZ9unH3tQ5rj66gPoEwffjH1Y/view?usp=drivesdk )
